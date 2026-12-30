@@ -1,0 +1,11 @@
+# Task 2: regression on tabular data
+numpy==2.6.0
+pandas==3.1.2
+scikit-learn==1.10.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+
+# Task 3: MNIST classifier
+torch==2.16.0

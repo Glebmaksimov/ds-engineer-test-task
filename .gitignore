@@ -1,0 +1,20 @@
+# Environment
+.venv/
+.env
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local-only files
+CLAUDE.md
+TASK_DESCRIPTION.pdf
+
+# Task 2: raw data and trained models
+task2_regression/data/*.csv
+!task2_regression/data/.gitkeep
+task2_regression/models/
